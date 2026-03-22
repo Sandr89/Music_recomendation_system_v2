@@ -1,0 +1,11 @@
+track_id,audio_path,genre_tags
+1,data/audio/1.mp3,rock;alternative
+2,data/audio/2.mp3,electronic;dance
+3,data/audio/3.mp3,jazz;instrumental
+4,data/audio/4.mp3,hiphop;rap
+5,data/audio/5.mp3,pop;dance
+6,data/audio/6.mp3,classical;instrumental
+7,data/audio/7.mp3,ambient;electronic
+8,data/audio/8.mp3,metal;rock
+9,data/audio/9.mp3,blues;jazz
+10,data/audio/10.mp3,folk;acoustic

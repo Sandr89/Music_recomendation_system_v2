@@ -1,0 +1,73 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Packaging / tooling
+*.egg-info/
+.eggs/
+dist/
+build/
+pip-log.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- ML / caches (large; regenerate locally) ---
+.cache/
+*.joblib
+*.faiss
+*.npy
+*.npz
+*.pt
+*.pth
+*.onnx
+*.bin
+# Hugging Face default cache if created inside repo
+models/
+checkpoints/
+
+# --- Project data (audio + MTG dumps; not for GitHub) ---
+data/audio/
+data/mtg_metadata/
+data/mtg_subset*.csv
+data/mtg_metadata.csv
+# Keep small example schema for contributors:
+!data/sample_metadata.csv
+
+# --- Generated artifacts (FAISS, metrics, JSON outputs) ---
+artifacts/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Logs ---
+*.log
+
+# --- Плани, хід роботи, нотатки Cursor (не для публічного репо) ---
+planning_music_recommender.md
+**/*.plan.md
+# Увесь каталог Cursor у проєкті (правила, плани, локальні налаштування)
+.cursor/
+# Чернетки / особисті нотатки — поклади сюди, якщо треба тримати поруч із кодом
+private/

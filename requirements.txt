@@ -1,0 +1,11 @@
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+tqdm>=4.66
+torch>=2.2
+torchaudio>=2.2
+transformers>=4.40
+yt-dlp>=2024.8.6
+faiss-cpu>=1.8.0
+gradio>=4.44.0
+librosa>=0.10.0
